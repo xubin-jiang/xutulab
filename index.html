@@ -43,13 +43,15 @@
   /* ---------- 头部导航 ---------- */
   header{
     position:sticky;top:0;z-index:50;
-    background:rgba(255,255,255,.86);backdrop-filter:blur(14px);
+    background:#fff;
     border-bottom:1px solid rgba(226,236,243,.9);
     transition:box-shadow .25s ease;
   }
   header.scrolled{box-shadow:0 4px 24px rgba(13,42,68,.08)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
   .brand{display:flex;align-items:center;gap:11px}
+  .brand-logo{height:40px;width:auto;display:block}
+  @media (max-width:640px){ .brand-logo{height:32px} }
   .brand .mark{
     width:38px;height:38px;border-radius:9px;flex:none;
     background:linear-gradient(135deg,var(--accent),var(--accent-2));
@@ -293,13 +295,7 @@
 <header id="topbar">
   <div class="wrap nav">
     <a class="brand" href="#top">
-      <span class="mark">
-        <svg viewBox="0 0 24 24"><path d="M9 2h6v3h-1v2.2l4 8.6A3 3 0 0 1 15.3 21H8.7A3 3 0 0 1 6 15.8l4-8.6V5H9V2zm1.9 7.4L8.6 15h6.8l-2.3-5.6h-2.2z"/></svg>
-      </span>
-      <span>
-        <b>续途检测</b>
-        <span>XUTU TESTING · SHANGHAI</span>
-      </span>
+      <img class="brand-logo" src="logo.png" alt="续途检测 XTT · 上海续途检测技术有限公司">
     </a>
     <nav class="menu">
       <a href="#services">服务领域</a>
